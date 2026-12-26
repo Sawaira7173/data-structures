@@ -1,5 +1,7 @@
 # Courier Parcel Tracking System
 
+
+
 A Data Structures semester project that models a real courier operation:
 parcel booking and tracking, delivery prioritisation, route finding between
 hubs, rider assignment and customer records — each feature backed by the
@@ -112,3 +114,5 @@ python -m unittest discover tests
 
 - [Architecture](docs/architecture.md)
 - [Data Structures Explained](docs/dsa-explanation.md)
+
+![Courier Parcel Tracking System](screenshots/courier-hero.png)
